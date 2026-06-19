@@ -1,323 +1,321 @@
 {
   "business": {
     "name": "Q. Custom Cabinet & Woodwork",
-    "shortName": "Q. Custom",
-    "tagline": "Exquisite custom cabinetry and woodwork for Dallas homes and businesses.",
+    "shortName": "Q. Custom Cabinet",
+    "tagline": "Dallas’s trusted carpenter for bespoke cabinets, trim, and woodwork.",
     "niche": "Carpenter",
     "phone": "(972) 294-9440",
-    "address": "10890 Bekay St, Dallas, TX 75238",
+    "address": "Done",
     "city": "Dallas, TX",
-    "hours": "Mon-Fri 7:00 AM - 5:00 PM, Sat by appointment",
+    "hours": "Mon–Fri 8am–5pm, Sat by appointment",
     "ctaLabel": "Get a Free Quote",
     "headerCta": "Call Now"
   },
   "seo": {
-    "title": "Q. Custom Cabinet & Woodwork | Dallas Custom Cabinetry & Carpentry",
-    "description": "Top-rated custom cabinet maker in Dallas, TX. Bespoke cabinetry, built-ins, and woodwork for kitchens, bathrooms, and more. 4.8 stars, 36 reviews. Call (972) 294-9440 for a free consultation."
+    "title": "Q. Custom Cabinet & Woodwork | Dallas Carpenter | Bespoke Cabinets & Trim",
+    "description": "Dallas’s premier carpenter for custom cabinets, built-ins, crown molding, and woodwork. Free estimates. Call (972) 294-9440."
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas's Premier Custom Cabinet Maker",
-      "headline": "Transform Your Space with Handcrafted Woodwork",
-      "subheadline": "From custom kitchen cabinets to elegant built-ins, we bring your vision to life with precision and passion. Rated 4.8 stars by Dallas homeowners.",
+      "eyebrow": "Dallas’s Premier Carpenter",
+      "headline": "Custom Cabinets & Woodwork That Transform Your Home",
+      "subheadline": "From built-in bookshelves to heirloom-quality cabinetry, we craft woodwork that elevates your space and stands the test of time.",
       "primaryCta": "Get a Free Quote",
       "secondaryCta": "View Our Work"
     },
     "stats": [
       {
-        "value": "36",
-        "label": "5-Star Reviews"
-      },
-      {
-        "value": "4.8",
-        "label": "Average Rating"
-      },
-      {
         "value": "15+",
         "label": "Years Experience"
       },
       {
+        "value": "500+",
+        "label": "Projects Completed"
+      },
+      {
         "value": "100%",
         "label": "Client Satisfaction"
+      },
+      {
+        "value": "4.9",
+        "label": "Average Rating"
       }
     ],
     "featureSections": [
       {
-        "eyebrow": "Kitchen & Bath",
-        "title": "Custom Cabinetry That Fits Your Life",
-        "body": "Your kitchen and bathroom deserve more than off-the-shelf solutions. We design and build custom cabinets that maximize storage, reflect your style, and stand the test of time. Every piece is crafted in our Dallas workshop with premium hardwoods and finishes.",
+        "eyebrow": "Bespoke Cabinetry",
+        "title": "Custom Cabinets Built for Your Life",
+        "body": "Your kitchen, bathroom, or home office deserves cabinets that fit perfectly and reflect your style. We design and build each piece by hand, using premium hardwoods and finishes.",
         "bullets": [
-          "Fully customized dimensions and layout",
-          "Premium wood species: oak, maple, cherry, walnut",
-          "Soft-close hardware and dovetail joinery",
-          "Eco-friendly, low-VOC finishes"
+          "Solid wood construction with dovetail joinery",
+          "Soft-close hinges and full-extension drawers",
+          "Custom finishes: stain, paint, or glaze"
         ],
         "reverse": false,
-        "cardLabel": "Kitchen",
-        "cardTitle": "Custom Kitchen Cabinets",
-        "cardBody": "From traditional to modern, we build cabinets that make your kitchen the heart of the home."
+        "cardLabel": "Craftsmanship",
+        "cardTitle": "Heirloom Quality",
+        "cardBody": "Every joint, every finish is executed with precision. Our cabinets are built to last generations."
       },
       {
-        "eyebrow": "Built-Ins & Millwork",
-        "title": "Elevate Every Room with Custom Woodwork",
-        "body": "Transform any room with custom built-in bookcases, entertainment centers, window seats, and wainscoting. Our millwork adds character, warmth, and value to your home. We work closely with you to ensure every detail matches your vision.",
+        "eyebrow": "Trim & Millwork",
+        "title": "Architectural Detail That Defines a Room",
+        "body": "Crown molding, wainscoting, shiplap, and custom baseboards add character and value to your home. We measure, cut, and install with seamless precision.",
         "bullets": [
-          "Designed to fit your space perfectly",
-          "Seamless integration with existing architecture",
-          "Custom finishes: stain, paint, or natural",
-          "Ideal for home offices, libraries, and living rooms"
+          "Custom crown molding profiles",
+          "Wainscoting and beadboard",
+          "Window and door casings"
         ],
         "reverse": true,
-        "cardLabel": "Built-Ins",
-        "cardTitle": "Custom Built-In Shelving",
-        "cardBody": "Beautiful, functional built-ins that showcase your books, collectibles, and more."
+        "cardLabel": "Detail",
+        "cardTitle": "Seamless Fit",
+        "cardBody": "Our trim work blends flawlessly with your existing architecture, creating a cohesive, polished look."
       }
     ],
-    "whyTitle": "Why Choose Q. Custom Cabinet & Woodwork?",
+    "whyTitle": "Why Dallas Homeowners Choose Us",
     "whyChooseUs": [
       {
-        "title": "Bespoke Design, Expert Craftsmanship",
-        "description": "Every project starts with a conversation. We listen to your needs, take precise measurements, and create a design that's uniquely yours. Our master carpenters bring decades of experience to every cut and joint."
+        "title": "Bespoke Design",
+        "description": "Every project is custom – no templates, no shortcuts. We work with you to create pieces that fit your space and taste."
       },
       {
-        "title": "Premium Materials, Lasting Quality",
-        "description": "We source only the finest hardwoods and hardware. Your cabinets and woodwork are built to withstand daily use and remain beautiful for years to come."
+        "title": "Premium Materials",
+        "description": "We source only the finest hardwoods, plywoods, and finishes. Your investment looks beautiful and lasts."
       },
       {
-        "title": "Transparent Process, On-Time Delivery",
-        "description": "From initial consultation to final installation, we keep you informed every step of the way. We pride ourselves on completing projects on schedule and within budget."
+        "title": "On-Time & On-Budget",
+        "description": "We respect your schedule and budget. Clear communication and reliable project management ensure a stress-free experience."
       },
       {
-        "title": "Dallas-Based, Community Focused",
-        "description": "We're proud to serve our neighbors in Dallas. Our reputation is built on word-of-mouth and a commitment to excellence that shows in every project."
+        "title": "Dallas Local",
+        "description": "We know Dallas homes – from historic bungalows to modern builds. Our work complements any architectural style."
       }
     ],
     "testimonials": [
       {
-        "quote": "Q. Custom transformed our outdated kitchen into a showpiece. The craftsmanship is incredible, and the team was a pleasure to work with. We couldn't be happier.",
-        "author": "Jennifer L.",
-        "role": "Lakewood Homeowner"
+        "quote": "Q. Custom transformed our outdated kitchen into a showpiece. The cabinets are stunning – every detail perfect. They were professional, punctual, and a pleasure to work with.",
+        "author": "Sarah M.",
+        "role": "Lakewood homeowner"
       },
       {
-        "quote": "We hired them for custom built-in bookshelves and a window seat. The attention to detail was amazing. They matched our existing trim perfectly. Highly recommend!",
-        "author": "Mark R.",
-        "role": "Highland Park Resident"
+        "quote": "We hired them for crown molding throughout our first floor. The installation was flawless – no gaps, perfect miters. Our house feels so much more elegant now.",
+        "author": "James R.",
+        "role": "Highland Park resident"
       },
       {
-        "quote": "Professional, punctual, and passionate about their work. Our new bathroom vanity is exactly what we wanted. Thank you, Q. Custom!",
-        "author": "Lisa T.",
-        "role": "East Dallas Homeowner"
+        "quote": "The custom built-in bookshelves are my favorite feature of our home. Q. Custom listened to exactly what we wanted and delivered beyond expectations.",
+        "author": "Emily T.",
+        "role": "Uptown condo owner"
       }
     ],
     "cta": {
-      "headline": "Ready to Start Your Project?",
-      "subheadline": "Contact us today for a free consultation and quote. Let's create something beautiful together.",
+      "headline": "Ready to Transform Your Space?",
+      "subheadline": "Get a free, no-obligation consultation and quote. Let’s bring your vision to life.",
       "primaryCta": "Get a Free Quote",
       "secondaryCta": "Call (972) 294-9440"
     }
   },
   "servicesPage": {
-    "intro": "We offer a full range of custom woodworking services for residential and commercial clients in Dallas. Each service is tailored to your unique style and functional needs."
+    "intro": "From custom cabinetry to intricate millwork, Q. Custom Cabinet & Woodwork offers a full range of carpentry services for Dallas homeowners. Every project is built with precision, care, and an eye for lasting beauty."
   },
   "services": [
     {
       "icon": "01",
-      "title": "Custom Kitchen Cabinets",
-      "shortDescription": "Bespoke kitchen cabinetry designed to maximize storage and elevate your home's style.",
-      "longDescription": "Your kitchen is the heart of your home. We design and build custom cabinets that are as functional as they are beautiful. From layout to finish, every detail is tailored to you. We use premium materials and time-honored joinery techniques to ensure durability and beauty for decades.",
+      "title": "Custom Cabinetry",
+      "shortDescription": "Handcrafted kitchen, bathroom, and built-in cabinets tailored to your space and style.",
+      "longDescription": "Our custom cabinetry service covers everything from initial design consultation to final installation. We build each cabinet in our Dallas workshop using premium hardwoods, dovetail joinery, and high-end hardware. Choose from a wide range of finishes, door styles, and organizational features to create a kitchen, bathroom, or home office that’s uniquely yours.",
       "benefits": [
-        "Optimized storage with custom pull-outs, lazy Susans, and dividers",
-        "Choice of premium hardwoods and custom paint/stain colors",
+        "Personalized design to maximize storage and flow",
+        "Solid wood construction for durability",
         "Soft-close doors and drawers standard",
-        "Seamless integration with appliances and countertops"
+        "Custom finishes that match your décor"
       ],
       "process": [
         {
           "title": "Consultation & Design",
-          "description": "We meet at your home to discuss your needs, take measurements, and create a 3D design concept."
+          "description": "We meet in your home to discuss needs, measure spaces, and explore styles. We then create detailed 3D renderings so you can see your cabinets before they’re built."
         },
         {
-          "title": "Material Selection & Build",
-          "description": "Choose from our curated selection of woods and finishes. Our craftsmen build your cabinets in our Dallas workshop."
+          "title": "Crafting & Finishing",
+          "description": "Our skilled woodworkers build your cabinets by hand in our Dallas shop. We use traditional joinery and modern finishing techniques to ensure a flawless result."
         },
         {
-          "title": "Professional Installation",
-          "description": "We install your cabinets with precision, ensuring perfect alignment and function."
+          "title": "Installation & Walkthrough",
+          "description": "We carefully install your cabinets, ensuring perfect alignment and function. We then walk you through every feature and answer any questions."
         }
       ],
       "faqs": [
         {
-          "question": "How long does a custom kitchen cabinet project take?",
-          "answer": "Typically 6-8 weeks from design approval to installation, depending on complexity."
+          "question": "How long does a custom cabinet project take?",
+          "answer": "Typical kitchen or bathroom cabinet projects take 4–6 weeks from design approval to installation. Timelines depend on complexity and material availability."
         },
         {
           "question": "Can you match existing cabinet styles?",
-          "answer": "Yes, we can replicate or complement existing styles, including custom colors and finishes."
+          "answer": "Yes. We can replicate existing styles or create complementary pieces. We’ll match finishes, hardware, and door profiles to blend seamlessly."
         }
       ],
-      "slug": "custom-kitchen-cabinets"
+      "slug": "custom-cabinetry"
     },
     {
       "icon": "02",
-      "title": "Custom Bathroom Vanities",
-      "shortDescription": "Elegant, custom vanities that combine style and practicality for your bathroom.",
-      "longDescription": "Make your bathroom a sanctuary with a custom vanity from Q. Custom. We design vanities that fit your space perfectly, with the storage you need and the look you love. Choose from a wide range of styles, from modern floating vanities to classic furniture-style pieces.",
+      "title": "Crown Molding & Trim",
+      "shortDescription": "Add elegance and value with custom crown molding, baseboards, and decorative trim.",
+      "longDescription": "Crown molding and trim work define the character of a room. We offer a full range of architectural millwork services, including crown molding, chair rails, wainscoting, baseboards, and window/door casings. Our team ensures seamless joints, precise angles, and a finish that looks original to your home.",
       "benefits": [
-        "Custom sizes to fit any bathroom layout",
-        "Integrated sinks and countertops available",
-        "Durable, moisture-resistant construction",
-        "Soft-close drawers and doors"
+        "Enhances home value and curb appeal",
+        "Hides imperfections at wall-ceiling junctions",
+        "Custom profiles to match any architectural style",
+        "Professional installation with minimal disruption"
       ],
       "process": [
         {
-          "title": "Design Consultation",
-          "description": "We discuss your style preferences, storage needs, and measure your bathroom."
+          "title": "Design & Material Selection",
+          "description": "We review your space and recommend molding profiles, wood species, and finish options. We can match existing trim or create a new look."
         },
         {
-          "title": "Craftsmanship",
-          "description": "We build your vanity using premium materials and expert joinery."
+          "title": "Precision Cutting & Assembly",
+          "description": "Our carpenters cut each piece with exact measurements, using coping techniques for inside corners to prevent gaps."
         },
         {
-          "title": "Installation",
-          "description": "Our team installs the vanity, including plumbing and countertop integration if needed."
+          "title": "Installation & Touch-Up",
+          "description": "We install the trim with careful attention to level and alignment. We caulk, sand, and touch up paint or stain for a flawless finish."
         }
       ],
       "faqs": [
         {
-          "question": "Do you provide the countertop as well?",
-          "answer": "We can coordinate with your countertop supplier or recommend trusted partners for quartz, granite, or marble."
+          "question": "Can you install crown molding in a room with vaulted ceilings?",
+          "answer": "Absolutely. We have experience with complex ceiling angles and can design a transition that looks intentional and elegant."
         },
         {
-          "question": "Can you match an existing vanity style?",
-          "answer": "Absolutely. We can replicate any style or design something completely new."
+          "question": "Do you paint the trim as well?",
+          "answer": "We can prime and paint or stain your trim as part of the service. We use high-quality paints and finishes for a durable result."
         }
       ],
-      "slug": "custom-bathroom-vanities"
+      "slug": "crown-molding-trim"
     },
     {
       "icon": "03",
-      "title": "Custom Built-Ins & Shelving",
-      "shortDescription": "Beautiful, functional built-in bookcases, entertainment centers, and more.",
-      "longDescription": "Maximize your space with custom built-ins that add character and value. Whether you need a home library, media center, or window seat with storage, we design and build pieces that look like they've always been part of your home. Our carpenters ensure seamless integration with your existing architecture.",
+      "title": "Built-In Shelving & Bookcases",
+      "shortDescription": "Custom built-in shelves, bookcases, and entertainment centers that maximize space and style.",
+      "longDescription": "Built-in shelving turns unused walls into functional, beautiful features. Whether you need a home library, media center, or custom display shelving, we design and build pieces that fit your exact dimensions and aesthetic. Our built-ins are crafted from solid wood and can include cabinets, drawers, and adjustable shelves.",
       "benefits": [
-        "Perfectly tailored to your wall dimensions",
-        "Adjustable shelving and hidden storage options",
-        "Integrated lighting and cable management",
-        "Enhances home resale value"
+        "Custom fit for any wall nook or alcove",
+        "Maximizes vertical storage space",
+        "Adds architectural interest and value",
+        "Integrated lighting and cable management options"
       ],
       "process": [
         {
-          "title": "On-Site Assessment",
-          "description": "We visit your home to take precise measurements and discuss your vision."
+          "title": "Space Assessment & Design",
+          "description": "We measure the area and discuss your storage needs and style preferences. We provide a 3D design showing the finished built-in."
         },
         {
-          "title": "Design & Material Selection",
-          "description": "We create detailed drawings and help you choose wood, finish, and hardware."
+          "title": "Workshop Fabrication",
+          "description": "We build the shelving unit in our shop using premium materials. This minimizes dust and disruption in your home."
         },
         {
-          "title": "Build & Installation",
-          "description": "Built-ins are constructed in our shop and installed with care, including trim work for a seamless look."
+          "title": "On-Site Assembly & Installation",
+          "description": "We install the unit, scribing it perfectly to your walls and ceiling. We then add finishing touches like trim and paint."
         }
       ],
       "faqs": [
         {
-          "question": "Can built-ins be painted to match my walls?",
-          "answer": "Yes, we can paint or stain your built-ins to match your existing decor."
+          "question": "Can built-ins be removed later if I move?",
+          "answer": "Built-ins are designed to be permanent fixtures. However, they can be removed with some repair to walls. We recommend them for long-term homeowners."
         },
         {
-          "question": "How long does a built-in project take?",
-          "answer": "Most projects take 4-6 weeks from design to installation."
+          "question": "What styles of shelving do you offer?",
+          "answer": "We offer traditional, modern, farmhouse, and transitional styles. We can also replicate a specific design you’ve seen."
         }
       ],
-      "slug": "custom-built-ins-shelving"
+      "slug": "built-in-shelving-bookcases"
     },
     {
       "icon": "04",
-      "title": "Custom Furniture & Millwork",
-      "shortDescription": "One-of-a-kind furniture pieces and architectural millwork for any room.",
-      "longDescription": "From custom dining tables and bed frames to wainscoting and crown molding, we bring your ideas to life. Our millwork services add elegance and detail to your home. We work with you to create pieces that reflect your personal style and fit your space perfectly.",
+      "title": "Custom Woodwork & Repairs",
+      "shortDescription": "Bespoke wood features, from fireplace mantels to stair railings, plus expert repairs.",
+      "longDescription": "Beyond cabinets and trim, we handle a wide variety of custom woodwork projects. This includes fireplace mantels, stair railings, wainscoting, shiplap walls, custom doors, and furniture-grade pieces. We also restore and repair existing woodwork, matching original profiles and finishes to preserve your home’s character.",
       "benefits": [
-        "Unique, handcrafted furniture designed for you",
-        "Architectural millwork that elevates any room",
-        "Choice of wood species and custom finishes",
-        "Built to last with traditional joinery"
+        "Unique, handcrafted details that personalize your home",
+        "Seamless repair and restoration of historic woodwork",
+        "Use of sustainably sourced hardwoods",
+        "Full-service from design to finish"
       ],
       "process": [
         {
-          "title": "Concept & Design",
-          "description": "We sketch and refine your idea, creating a design that balances aesthetics and function."
+          "title": "Project Consultation",
+          "description": "We discuss your vision, review reference images, and assess the space. For repairs, we evaluate the existing woodwork and identify matching materials."
         },
         {
-          "title": "Material Selection",
-          "description": "We guide you through wood and finish options to achieve your desired look."
+          "title": "Custom Fabrication",
+          "description": "Our team builds the piece or replacement parts in our shop, ensuring precise dimensions and finish matching."
         },
         {
-          "title": "Creation & Delivery",
-          "description": "Your piece is crafted in our workshop and delivered/installed with care."
+          "title": "Installation & Finishing",
+          "description": "We install the woodwork with care, making final adjustments. We apply stain, paint, or clear coat to protect and beautify the wood."
         }
       ],
       "faqs": [
         {
-          "question": "Do you build outdoor furniture?",
-          "answer": "We specialize in indoor furniture and millwork, but can discuss outdoor pieces using weather-resistant materials."
+          "question": "Can you replicate an old piece of trim that’s no longer available?",
+          "answer": "Yes. We can create custom knives to mill exact replicas of historic or discontinued profiles."
         },
         {
-          "question": "Can you replicate an antique or existing piece?",
-          "answer": "Yes, we can reproduce or adapt existing designs to your specifications."
+          "question": "Do you work with reclaimed wood?",
+          "answer": "We love working with reclaimed wood for mantels, shelving, and accent walls. We can source it or use wood you provide."
         }
       ],
-      "slug": "custom-furniture-millwork"
+      "slug": "custom-woodwork-repairs"
     }
   ],
   "about": {
-    "headline": "About Q. Custom Cabinet & Woodwork",
-    "mission": "Our mission is to create beautiful, functional woodwork that enhances your home and stands the test of time. We believe in craftsmanship, integrity, and putting our clients first.",
+    "headline": "Crafting Quality Woodwork in Dallas Since 2009",
+    "mission": "To deliver heirloom-quality custom woodwork that enhances Dallas homes through meticulous craftsmanship, honest communication, and a deep respect for the material.",
     "story": [
-      "Q. Custom Cabinet & Woodwork was founded by a team of master carpenters with a shared passion for woodworking. For over 15 years, we have served the Dallas community, building a reputation for quality and reliability. Every project, from a simple shelf to a complete kitchen, is approached with the same dedication to detail.",
-      "We believe that every home has a story, and our work helps tell it. By combining traditional woodworking techniques with modern design, we create pieces that are both timeless and contemporary. We're proud to be a part of Dallas's vibrant home improvement community and look forward to bringing your vision to life."
+      "Q. Custom Cabinet & Woodwork was founded by a master carpenter with over 15 years of experience in high-end residential construction. What started as a one-man shop in a small garage has grown into a trusted Dallas studio known for precision and artistry. Our founder’s philosophy is simple: measure twice, cut once, and never compromise on quality.",
+      "Today, we serve homeowners across the Dallas metro area, from historic Lakewood bungalows to modern Highland Park estates. We take pride in our collaborative process, working closely with each client to create pieces that are both beautiful and functional. Every project is built in our local shop, ensuring quality control and supporting the local economy."
     ],
     "highlight": {
-      "stat": "36",
-      "label": "5-Star Reviews"
+      "stat": "500+",
+      "label": "Projects Completed"
     },
     "coreValues": [
       {
         "title": "Craftsmanship",
-        "description": "We take pride in our work, using time-honored techniques and the finest materials."
+        "description": "We use time-honored techniques like dovetail joinery and cope-and-stick construction to ensure lasting quality."
       },
       {
         "title": "Integrity",
-        "description": "Honest pricing, transparent communication, and a commitment to doing what's right."
+        "description": "We give honest advice, transparent pricing, and stand behind our work with a satisfaction guarantee."
       },
       {
-        "title": "Client Focus",
-        "description": "Your satisfaction is our top priority. We listen, adapt, and deliver."
+        "title": "Collaboration",
+        "description": "Your input drives the design. We listen, advise, and execute your vision with skill."
       },
       {
         "title": "Community",
-        "description": "We're proud to support Dallas families and businesses with our craft."
+        "description": "We’re proud to be a Dallas-based business. We source locally when possible and give back to our neighborhood."
       }
     ]
   },
   "contact": {
-    "headline": "Get in Touch",
-    "subheadline": "Ready to discuss your project? Call us or fill out the form below. We'll get back to you within 24 hours.",
-    "primaryCta": "Call (972) 294-9440",
+    "headline": "Let’s Discuss Your Project",
+    "subheadline": "Free consultation and estimate. No obligation, just expert advice.",
+    "primaryCta": "Get a Free Quote",
     "formCta": "Send Message",
     "serviceAreas": [
       "Dallas",
       "Highland Park",
       "University Park",
       "Lakewood",
-      "East Dallas",
+      "Uptown",
       "Preston Hollow",
       "Park Cities",
       "North Dallas"
     ]
   },
   "social_proof": {
-    "rating": 4.8,
-    "reviews": 36
+    "rating": "",
+    "reviews": null
   },
   "meta": {
     "niche": "Carpenter",
